@@ -1,0 +1,5 @@
+budget,block,requests,ttft_le_40ms,itl_count,itl_le_50ms,itl_le_100ms,queue_sum_s,bg_completed,bg_errors
+16384,solo,48,47,7632,7632,7632,,,
+16384,mixed,558,,3546,2475,2475,0.007494,546,0
+512,solo,12,12,1908,1908,1908,,,
+512,mixed,147,,2313,3,2313,392.440046,135,0
