@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 372" role="img" aria-labelledby="title desc">
+<title id="title">A smoother stream costs a longer initial wait</title>
+<desc id="desc">Median of twelve direct requests per budget. Three concurrent background prompt workers on an A40.</desc>
+<rect width="840" height="372" fill="#f6f8f7"/>
+<g font-family="Arial, sans-serif" font-size="16" fill="#152d35">
+<text x="28" y="40" font-size="23" font-weight="bold">A smoother stream costs a longer initial wait</text>
+<text x="28" y="70">vLLM 0.35.0  /  A40  /  12 requests per token budget  /  three background workers</text>
+<text x="28" y="111" font-weight="bold">Longest gap after the first text · median</text>
+<text x="28" y="140">16,384 tokens</text>
+<rect x="160" y="125" width="326.87" height="17" rx="2" fill="#235889"/>
+<text x="498.87" y="140">2,334.75 ms</text>
+<text x="28" y="171">512 tokens</text>
+<rect x="160" y="156" width="13.75" height="17" rx="2" fill="#087665"/>
+<text x="185.75" y="171">98.25 ms</text>
+<text x="28" y="230" font-weight="bold">Time to first text · median</text>
+<text x="28" y="259">16,384 tokens</text>
+<rect x="160" y="244" width="129.97" height="17" rx="2" fill="#235889"/>
+<text x="301.97" y="259">928.38 ms</text>
+<text x="28" y="290">512 tokens</text>
+<rect x="160" y="275" width="523.84" height="17" rx="2" fill="#087665"/>
+<text x="695.84" y="290">3,741.72 ms</text>
+<text x="28" y="348" font-size="14">Direct mixed load only. Both panels use the same linear scale. Source · samples.csv</text></g></svg>
